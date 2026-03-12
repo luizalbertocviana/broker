@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "server",
+  "dolt_database": "broker",
+  "project_id": "8560d7bb-2acc-46e4-a43c-e96734d1a002"
+}
